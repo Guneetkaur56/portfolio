@@ -55,14 +55,11 @@ export const About = () => {
           className="empty-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
         >
           I'm a Computer Science (Data Science) student focused on Machine
-          Learning, statistical analysis, and building data-driven solutions.
-          My interests span the entire data science lifecycle, from data
-          exploration and statistical modelling to feature engineering,
-          predictive analytics, and machine learning model development. I enjoy
-          uncovering patterns, solving real-world problems, and transforming
-          complex data into meaningful insights. I'm always eager to learn,
-          collaborate, and build impactful solutions. Let's connect and create
-          something meaningful with data!
+          Learning, Generative AI, and data-driven solutions. From exploring
+          data and engineering features to building and deploying models, I
+          enjoy turning complex data into real-world impact. I've built an AI
+          crop advisory app with the Gemini API and a cloud ETL pipeline on
+          AWS. Let's connect and create something meaningful with data.
         </motion.p>
 
         {/* Service Card */}

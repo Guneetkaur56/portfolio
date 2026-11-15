@@ -47,20 +47,20 @@ export const NAV_LINKS = [
 // Services
 export const SERVICES = [
   {
-    title: "Machine Learning",
-    icon: web,
-  },
-  {
-    title: "Data Analysis",
-    icon: mobile,
-  },
-  {
-    title: "SQL & Databases",
+    title: "Data Pipelines & Cloud",
     icon: backend,
   },
   {
-    title: "Problem Solving",
+    title: "Generative AI",
     icon: creator,
+  },
+  {
+    title: "Data Analysis & SQL",
+    icon: mobile,
+  },
+  {
+    title: "Machine Learning",
+    icon: web,
   },
 ] as const;
 
@@ -101,9 +101,9 @@ export const EXPERIENCES = [
     iconBg: "#ffffff",
     date: "2025",
     points: [
-      "Qualified for the internal university finale with AGRIWISE, an AI platform for crop yield prediction.",
-      "Built and compared regression models (Linear, Ridge, Random Forest, XGBoost) on 28,000+ records.",
-      "Cut RMSE from 9.40 to 3.88 (58%) with a tuned Random Forest.",
+      "Developed an AI crop advisory web app for crop disease diagnosis from images, yield estimation, and an agricultural chatbot using the Google Gemini API and AI-assisted development tools.",
+      "Designed prompts to generate farmer-friendly diagnoses and crop-management recommendations.",
+      "Created an interactive dashboard to track crop health and predictions; deployed the app on Vercel.",
     ],
   },
   {
@@ -123,20 +123,20 @@ export const EXPERIENCES = [
 // Projects
 export const PROJECTS = [
   {
-    name: "Crop Yield Prediction",
+    name: "Agriwise.AI",
     description:
-      "Regression models on 28,000+ agricultural records with engineered geographic and temporal features. A tuned Random Forest cut RMSE from 9.40 to 3.88, a 58% improvement over the baseline.",
+      "Developed an AI crop advisory web app for image-based crop disease diagnosis, yield estimation, and an agricultural chatbot using the Google Gemini API. It provides farmer-friendly diagnoses and crop-management recommendations, with an interactive dashboard for crop health and predictions; deployed on Vercel.",
     tags: [
       {
-        name: "python",
+        name: "google-gemini-api",
         color: "blue-text-gradient",
       },
       {
-        name: "xgboost",
+        name: "generative-ai",
         color: "green-text-gradient",
       },
       {
-        name: "scikit-learn",
+        name: "vercel",
         color: "pink-text-gradient",
       },
     ],
@@ -144,9 +144,9 @@ export const PROJECTS = [
     source_code_link: "https://github.com/Guneetkaur56/AgriWise.AI",
   },
   {
-    name: "Breast Cancer Classification",
+    name: "Customer Purchase Prediction",
     description:
-      "SVM classifier comparing Linear, RBF, and Polynomial kernels. The GridSearchCV-tuned RBF kernel reached 96.5% accuracy and 0.98 ROC-AUC, with a reproducible preprocessing and evaluation pipeline.",
+      "Built a binary classification model to predict customer purchase behavior from demographic features. Developed a Python and AWS S3 (boto3) ETL pipeline to clean, process, and store data and model metrics. Feature-scaled Logistic Regression achieved 81% accuracy and 0.91 ROC-AUC.",
     tags: [
       {
         name: "python",
@@ -161,14 +161,14 @@ export const PROJECTS = [
         color: "pink-text-gradient",
       },
     ],
-    image: svm,
+    image: purchase,
     source_code_link:
-      "https://github.com/Guneetkaur56/Breast-Cancer-Classification-using-Support-Vector-Machine-SVM-",
+      "https://github.com/Guneetkaur56/Logistic_regression_project-",
   },
   {
-    name: "Customer Purchase Prediction",
+    name: "Breast Cancer Classification using SVM",
     description:
-      "Logistic Regression predicting purchase behaviour from demographics, with 81% accuracy and 0.91 ROC-AUC. Decision boundaries show age and estimated salary as the key predictors.",
+      "Built an SVM classifier on the Wisconsin Breast Cancer dataset using Linear, RBF, and Polynomial kernels. The GridSearchCV-tuned RBF kernel achieved 96.5% accuracy and 0.98 ROC-AUC, with a reproducible preprocessing-to-prediction pipeline.",
     tags: [
       {
         name: "python",
@@ -179,13 +179,17 @@ export const PROJECTS = [
         color: "green-text-gradient",
       },
       {
-        name: "eda",
+        name: "pandas",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "aws-s3",
         color: "pink-text-gradient",
       },
     ],
-    image: purchase,
+    image: svm,
     source_code_link:
-      "https://github.com/Guneetkaur56/Logistic_regression_project-",
+      "https://github.com/Guneetkaur56/Breast-Cancer-Classification-using-Support-Vector-Machine-SVM-",
   },
 ] as const;
 
